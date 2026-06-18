@@ -1,0 +1,22 @@
+[
+    {
+        "shoe_001": {
+            "type": "мужская",
+            "kind": "кроссовки",
+            "color": "белый",
+            "price": 5500.0,
+            "manufacturer": "Nike",
+            "size": 42
+        }
+    },
+    {
+        "shoe_002": {
+            "type": "женская",
+            "kind": "туфли",
+            "color": "черный",
+            "price": 2500,
+            "manufacturer": "Clarks",
+            "size": 43
+        }
+    }
+]
